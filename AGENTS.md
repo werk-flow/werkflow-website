@@ -33,7 +33,7 @@ Business facts have their home in [the business index](../werkflow-business/docs
 
 For business, audience, copy, offer presentation, and conversion decisions, use hormozi-advisor and the business library's [required baseline](../werkflow-business/docs/library/baseline.md), then the relevant deep references. Apply the perspective as input alongside evidence and founder decisions.
 
-All customer-facing copy must be at or below a fifth-grade reading level. Use natural German, proper umlauts and ß, and a respectful adult tone. Apply copywriting and unslop before marking copy ready. Preserve material conditions and verify claims.
+All customer-facing copy must be at or below a fifth-grade reading level. Use natural German that says "du", as the [copy standard](../werkflow-business/docs/copy-standard.md#say-du) sets, with proper umlauts and ß and a respectful adult tone. Apply copywriting and unslop before marking copy ready. Preserve material conditions and verify claims.
 
 Use frontend-design for actual UI work. Its creative guidance does not override the real brief, WerkFlow's confirmed brand, accessibility, or source accuracy. Hypothetical client stories in an upstream skill are not facts about WerkFlow. The [scope document](docs/scope.md) owns website-specific design boundaries.
 
