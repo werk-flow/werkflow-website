@@ -6,7 +6,7 @@ Status: living — last reviewed 2026-09-22
 
 The website will present WerkFlow and host campaign landing pages at werk-flow.app and www.werk-flow.app. Its audience and offer come from the [business documents](../../werkflow-business/docs/README.md). Tamay confirmed that it will have supporting backend functionality and is not limited to a static brochure.
 
-Fifteen landing-page design studies are implemented, using Next.js App Router, TypeScript, Tailwind CSS, and Bun. Five come from [astra](../astra/README.md), five from [opus](../opus/README.md), and five from [fable](../fable/README.md); opus was written without reading the astra directory, and fable without reading either, so the three sets are independent proposals. The opus design reasoning and claim boundaries live in its [design plan](../opus/docs/design-plan.md); fable's live in its README and its shared claims file.
+Landing-page design studies are implemented in [astra](../astra/README.md), [opus](../opus/README.md), and [fable](../fable/README.md), using Next.js App Router, TypeScript, Tailwind CSS, and Bun. Opus was written without reading the astra directory, and fable without reading either, so the three sets are independent proposals. The opus design reasoning and claim boundaries live in its [design plan](../opus/docs/design-plan.md); fable's live in its README and its shared claims file.
 
 One application at the repository root serves all of them and is the only thing that builds. It owns the routes, the shared overview at `/`, and the one switcher that moves between any two designs. Each model keeps its own page code, stylesheet, and assets in its own directory, and each stylesheet is scoped so that no set can style another: astra rules sit under `.astra`, opus rules under `.d1` to `.d5`, fable rules under `.f1` to `.f5`. Routes are `/astra/one` to `/astra/five`, `/opus/one` to `/opus/five`, and `/fable/one` to `/fable/five`, so the model that built a page is visible in its address.
 
@@ -28,7 +28,7 @@ Both root and www domains are intended for this site; choose the canonical domai
 
 ## Brand and usability
 
-Use the established WerkFlow brand as the starting point. The [app's brand rules](../../werkflow-app/AGENTS.md) and app/globals.css own its current identity and theme values. The website may develop a more expressive marketing layout without inventing a conflicting brand.
+Use the established WerkFlow brand as the starting point. The [app's brand rules](../../werkflow-app/.claude/skills/werkflow-design/SKILL.md) and app/globals.css own its current identity and theme values. The website may develop a more expressive marketing layout without inventing a conflicting brand.
 
 Astra defines its tokens in astra/astra.css and opus in each file under opus/designs, both based on the committed app palette. App component rules are not automatically website component requirements. Preserve readable contrast, keyboard use, visible focus, responsive layout, and reduced-motion preferences.
 

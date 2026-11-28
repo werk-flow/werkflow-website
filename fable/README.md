@@ -2,7 +2,7 @@
 
 Status: living — last reviewed 2026-09-25
 
-Five landing-page designs for WerkFlow, built by Fable without reading the astra or opus directories. They answer the same brief as the other sets: one page per design, German copy for SHK business owners, one action, a local form that sends nothing. The root application serves them at `/fable/one` to `/fable/five`; `/fable` opens the first, and the shared overview and switcher list them beside the other two sets.
+Five landing-page designs for WerkFlow, built by Fable without reading the astra or opus directories. They answer the same brief as the other sets: one page per design, German copy for SHK business owners, one action, a local form that sends nothing. The root application serves them at `/fable/one` to `/fable/five`; `/fable` opens the first, and the shared overview and switcher list them beside the [astra](../astra/README.md) and [opus](../opus/README.md) studies.
 
 ## Layout
 

@@ -4,8 +4,8 @@ Status: living — last reviewed 2026-09-22
 
 Five independent landing-page designs for WerkFlow. This directory holds their page code
 and stylesheets; the application that serves them lives at the repository root, together
-with the five astra designs. They were written without reading the astra directory, so
-the two sets are independent proposals.
+with the [astra](../astra/README.md) and [fable](../fable/README.md) studies. Opus was written without reading the astra directory,
+so the opus and astra sets are independent proposals.
 
 Nothing here is published. The pages are drafts for review.
 
@@ -19,7 +19,7 @@ bun run dev
 ```
 
 The five pages are `/opus/one` through `/opus/five`, and `/opus` redirects to the first.
-The switcher at the bottom of every page moves between all ten designs; `/` lists them.
+The switcher at the bottom of every page moves between all astra, opus, and fable designs; `/` lists them.
 
 | Command | What it does |
 | --- | --- |

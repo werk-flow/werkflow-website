@@ -2,9 +2,9 @@
 
 ## Purpose
 
-This repository owns the future public website, campaign landing pages, and their supporting web functionality for werk-flow.app and www.werk-flow.app. The intended stack is Next.js App Router, TypeScript, Tailwind CSS, and Bun, deployed as a separate Next.js project on Vercel. The [scope](docs/scope.md) records the planned VSL, lead form, and possible booking flow. One Next.js application at the repository root serves ten landing-page design studies: five from [astra](astra/README.md) under /astra and five from [opus](opus/README.md) under /opus, with a shared overview and switcher in [app](app). Each model's page code, stylesheet, and assets stay in its own directory. Their forms are local previews. No analytics integration, live submission service, domain, or public page is active.
+This repository owns the future public website, campaign landing pages, and their supporting web functionality for werk-flow.app and www.werk-flow.app. The intended stack is Next.js App Router, TypeScript, Tailwind CSS, and Bun, deployed as a separate Next.js project on Vercel. The [scope](docs/scope.md) records the planned VSL, lead form, and possible booking flow. One Next.js application at the repository root serves landing-page design studies from [astra](astra/README.md) under /astra, [opus](opus/README.md) under /opus, and [fable](fable/README.md) under /fable, with a shared overview and switcher in [app](app). Each model's page code, stylesheet, and assets stay in its own directory. Their forms are local previews. No analytics integration, live submission service, domain, or public page is active.
 
-Tamay owns product and offer work. John owns marketing, sales, and customer work. Read [website scope](docs/scope.md) and the shared business sources before creating pages.
+The business [Purpose and ownership](../werkflow-business/AGENTS.md#purpose-and-ownership) section defines the founder roles. Read [website scope](docs/scope.md) and the shared business sources before creating pages.
 
 ## Part of the WerkFlow workspace
 
@@ -14,7 +14,8 @@ The parent Code folder holds independent sibling repositories. It is not a Git r
 | --- | --- | --- |
 | [werkflow-website](docs/README.md) | Website pages, page behavior, and future delivery configuration | Building or changing the public website |
 | [werkflow-business](../werkflow-business/AGENTS.md) | Avatar, offer, acquisition, approved business context, Hormozi library, marketing work | Choosing an audience, claim, message, or call to action |
-| [werkflow-app](../werkflow-app/AGENTS.md) | Product implementation, roadmap, infrastructure, and release evidence | Verifying product availability or behavior |
+| `werkflow-planning` | Private roadmap, plans, tasks, and operations scripts for every agent machine | Planning work or running workspace operations |
+| [werkflow-app](../werkflow-app/AGENTS.md) | Product implementation, infrastructure, and release evidence | Verifying product availability or behavior |
 
 You may go up one directory and read relevant sibling context. Read the sibling's AGENTS.md and doc index first. Respect host permissions. Reading is not permission to change or synchronize a sibling checkout. Missing context must be identified rather than guessed.
 

@@ -2,7 +2,7 @@
 
 Status: draft — last reviewed 2026-09-22
 
-Five independent landing-page compositions for WerkFlow. This directory holds their page code, components, and stylesheet; the application that serves them lives at the repository root, together with the five opus designs.
+Five independent landing-page compositions for WerkFlow. This directory holds their page code, components, and stylesheet; the application that serves them lives at the repository root, alongside the [opus](../opus/README.md) and [fable](../fable/README.md) studies.
 
 ## Run and compare
 
@@ -13,7 +13,7 @@ bun install
 bun run dev
 ```
 
-The five pages are `/astra/one` through `/astra/five`, and `/astra` redirects to the first. The switcher at the bottom of every page moves between all ten designs; `/` lists them.
+The five pages are `/astra/one` through `/astra/five`, and `/astra` redirects to the first. The switcher at the bottom of every page moves between all astra, opus, and fable designs; `/` lists them.
 
 ## What lives where
 

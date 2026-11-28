@@ -22,10 +22,10 @@ Finish with a deletion pass. Remove unused files, duplicate facts, speculative s
 
 Commit and push on your own once the change is not risky. Publication requires authorization for the relevant hosting action. A separate Vercel project using Next.js is intended, with werk-flow.app and www.werk-flow.app. No Vercel project, DNS change, or deployment configuration is created by this foundation. GitHub publication alone does not implement or launch the site.
 
-When hosting is introduced, document this website's own preview and production mapping here. The app's partner-preview branch, Supabase projects, and release procedure are not inherited automatically.
+When hosting is introduced, document this website's own preview and production mapping here. The app's main is staging on DEV; its production branch is PROD and provides production release evidence. Its Supabase projects and release procedure remain separate from website delivery.
 
 Record the business revision and product-release evidence used by a published page. After an offer or relevant product change, review affected live pages against those sources. This is an editorial responsibility until a real check is implemented.
 
 ## Local design checks
 
-The root application owns every route. Run bun run lint, bun run typecheck, and bun run build from the repository root; there is no second application to build. The [Astra README](../astra/README.md) and the [Opus README](../opus/README.md) own their own design decisions, claim boundaries, and review notes. Review the affected routes on desktop and mobile, including the shared switcher, dialogs, local form validation, workflow tabs, and FAQ. Every enquiry flow is a local simulation and has no submission service.
+The root application owns every route. Run bun run lint, bun run typecheck, and bun run build from the repository root; there is no second application to build. The [Astra README](../astra/README.md), [Opus README](../opus/README.md), and [Fable README](../fable/README.md) own their design decisions, claim boundaries, and review notes. Review the affected routes on desktop and mobile, including the shared switcher, dialogs, local form validation, workflow tabs, and FAQ. Every enquiry flow is a local simulation and has no submission service.
