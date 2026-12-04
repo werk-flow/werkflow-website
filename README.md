@@ -21,8 +21,13 @@ and assets:
 | `/opus/one` … `/opus/five` | [opus](opus/README.md) | shared brand files in `public` |
 | `/fable/one` … `/fable/five` | [fable](fable/README.md) | shared brand files in `public` |
 
-`/` lists every study. A switcher sits on every page and moves between any two of them; keys `1`–`5` change the
-design, `A`, `O` and `F` change the model, `0` opens the overview. Hosting, domains, and public launch remain
-separate tasks.
+`/entwuerfe` lists every study. A switcher sits on every study and moves between any two of them; keys `1`–`5`
+change the design, `A`, `O` and `F` change the model, `0` opens the overview. The studies live in the `app/(studies)`
+route group with their own stylesheet and switcher, and are marked noindex.
+
+`/`, `/impressum` and `/datenschutz` are the public holding site: system font, black on white, no brand, no
+cookies, tracking, external fonts or scripts. `app/site.css` styles them. `proxy.ts` answers 404 for every study
+route on werk-flow.app and www.werk-flow.app, so the public domains show only these three pages. The studies stay
+reachable on the Vercel deployment URLs.
 
 Origin is [werk-flow/werkflow-website](https://github.com/werk-flow/werkflow-website). Git publication is separate from deploying a website or connecting domains.

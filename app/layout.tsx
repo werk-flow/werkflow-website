@@ -1,29 +1,25 @@
 import type { Metadata } from 'next'
 import type { ReactNode } from 'react'
-import { GlobalNav } from './components/global-nav'
-import './globals.css'
+import './site.css'
 
 export const metadata: Metadata = {
   title: {
-    default: 'WerkFlow — Entwürfe',
-    template: '%s',
+    default: 'WerkFlow',
+    template: '%s · WerkFlow',
   },
   description:
-    'Fünfzehn Landingpage-Entwürfe für WerkFlow, je fünf von Astra, Opus und Fable. Interne Studien, keine veröffentlichte Seite.',
-  icons: { icon: '/favicon.svg' },
-  robots: { index: false, follow: false },
+    'WerkFlow ist eine Software für Betriebe aus Sanitär, Heizung und Klima. Sie ist noch in Entwicklung.',
 }
 
+/**
+ * The root layout stays bare on purpose: the public holding pages carry no visual
+ * identity. The design studies add their own stylesheet and switcher in
+ * app/(studies)/layout.tsx.
+ */
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
     <html lang="de">
-      <body>
-        <a className="skip-link" href="#main">
-          Zum Inhalt
-        </a>
-        {children}
-        <GlobalNav />
-      </body>
+      <body>{children}</body>
     </html>
   )
 }

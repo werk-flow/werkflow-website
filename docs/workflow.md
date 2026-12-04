@@ -1,6 +1,6 @@
 # Website session workflow
 
-Status: living — last reviewed 2026-09-25
+Status: living — last reviewed 2026-12-04
 
 ## Start a session
 
@@ -20,9 +20,9 @@ Finish with a deletion pass. Remove unused files, duplicate facts, speculative s
 
 ## Publish separately from the app
 
-Commit and push on your own once the change is not risky. Publication requires authorization for the relevant hosting action. A separate Vercel project using Next.js is intended, with werk-flow.app and www.werk-flow.app. No Vercel project, DNS change, or deployment configuration is created by this foundation. GitHub publication alone does not implement or launch the site.
+Commit and push on your own once the change is not risky. Publication requires authorization for the relevant hosting action. GitHub publication alone does not launch a page.
 
-When hosting is introduced, document this website's own preview and production mapping here. The app's main is staging on DEV; its production branch is PROD and provides production release evidence. Its Supabase projects and release procedure remain separate from website delivery.
+The Vercel project `werkflow-website` builds every branch as a preview and `main` as production. Production serves werk-flow.app and www.werk-flow.app once the owner has attached them; DNS stays at Namecheap, and only the owner changes it. Merging to `main` therefore publishes the public pages, so a change to `/`, `/impressum` or `/datenschutz` needs the same care as any publication. The design studies are hidden on those domains by `proxy.ts`. The app's main is staging on DEV; its production branch is PROD and provides production release evidence. Its Supabase projects and release procedure remain separate from website delivery.
 
 Record the business revision and product-release evidence used by a published page. After an offer or relevant product change, review affected live pages against those sources. This is an editorial responsibility until a real check is implemented.
 
