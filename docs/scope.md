@@ -1,6 +1,6 @@
 # Website scope
 
-Status: living — last reviewed 2026-09-22
+Status: living — last reviewed 2026-12-04
 
 ## Purpose and current state
 
@@ -10,7 +10,9 @@ Landing-page design studies are implemented in [astra](../astra/README.md), [opu
 
 One application at the repository root serves all of them and is the only thing that builds. It owns the routes, the shared overview at `/`, and the one switcher that moves between any two designs. Each model keeps its own page code, stylesheet, and assets in its own directory, and each stylesheet is scoped so that no set can style another: astra rules sit under `.astra`, opus rules under `.d1` to `.d5`, fable rules under `.f1` to `.f5`. Routes are `/astra/one` to `/astra/five`, `/opus/one` to `/opus/five`, and `/fable/one` to `/fable/five`, so the model that built a page is visible in its address.
 
-Deployment is intended to use a Vercel project with the Next.js framework preset and the repository root as its root directory. Choosing one design, combining them, or publishing any of them is separate authorized work; no study is a selected design. Backend services, hosting configuration, and launch date remain open. Nothing is connected to a domain yet.
+The Vercel project `werkflow-website` deploys the repository root with the Next.js preset. Choosing one design, combining them, or publishing any of them is separate authorized work; no study is a selected design. Backend services and the launch of a real landing page remain open.
+
+Until then, werk-flow.app shows a deliberately plain holding site at `/`, `/impressum` and `/datenschutz`, requested 2026-12-04 because partners may look the company up. It commits to no visual identity: system font, black on white, no logo, colour, illustration or marketing claim. It sets no cookies and loads nothing from other hosts, which keeps the privacy notice short. Adding any of those means updating `/datenschutz` first. The Impressum and privacy texts are researched working texts, not legal advice; their sources are listed in the Datenschutz page code.
 
 The founders' [public-offer condition](../../werkflow-business/docs/offer.md#next-public-offer) governs future launch messaging. A draft page must label planned scope appropriately and must not invent a trial, price, guarantee, store link, or current AI feature.
 
