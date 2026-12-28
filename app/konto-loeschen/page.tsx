@@ -3,7 +3,7 @@ import { SitePage } from '../site-page'
 
 export const metadata: Metadata = {
   title: 'Konto löschen',
-  description: 'So kannst du dein WerkFlow-Konto und die Daten dazu löschen lassen. Das geht auch ohne Anmeldung.',
+  description: 'So fragst du die Löschung deines WerkFlow-Kontos an. Das geht auch ohne Anmeldung.',
 }
 
 export default function KontoLoeschenPage() {
@@ -27,10 +27,15 @@ export default function KontoLoeschenPage() {
         Wir prüfen mit dir, ob das Konto dir gehört. Geht es um Daten aus deinem Betrieb, klären
         wir die Anfrage mit ihm. Du kannst dich auch melden, wenn es nur um einzelne Daten geht.
       </p>
+      <p>
+        Auf deinen Antrag nach der DSGVO antworten wir dir so schnell wie möglich, spätestens
+        nach einem Monat. Bei vielen oder schwierigen Anträgen haben wir bis zu zwei Monate
+        mehr Zeit. Dann sagen wir dir im ersten Monat, warum es länger dauert.
+      </p>
 
       <h2>Mit Anmeldung</h2>
       <p>
-        Prüfe zuerst, ob auf deinem Handy noch Zeiten oder Arbeitsnachweise auf den Versand warten.
+        Prüfe zuerst, ob auf deinem Handy noch Einträge auf den Versand warten.
         Kläre fehlende Einträge mit deinem Betrieb. Nach dem Löschen kannst du sie mit diesem Konto
         nicht mehr senden.
       </p>
@@ -57,8 +62,8 @@ export default function KontoLoeschenPage() {
         </li>
         <li>
           Melde dich noch einmal <a href="https://app.werk-flow.app/login">im Browser</a> an.
-          Wähle auf der <a href="https://app.werk-flow.app/onboarding/start">Startseite zur Einrichtung</a>{' '}
-          „Konto löschen“. Bestätige mit „Konto löschen“. Das lässt sich nicht rückgängig machen.
+          Öffne die <a href="https://app.werk-flow.app/onboarding/start">Startseite zur Einrichtung</a>.
+          Wähle „Konto löschen“. Bestätige mit „Konto löschen“. Das lässt sich nicht rückgängig machen.
         </li>
       </ol>
       <p>
@@ -84,17 +89,17 @@ export default function KontoLoeschenPage() {
       <h2>Was passiert mit einem Abo?</h2>
       <p>
         Hast du schon ein WerkFlow-Abo bezahlt, aber noch keine Organisation angelegt?
-        Dann endet dieses Abo, bevor wir dein Konto löschen. Den gezahlten Betrag bekommst du
-        in diesem Fall nicht zurück.
+        Dann endet dieses Abo, bevor wir dein Konto löschen. WerkFlow erstattet den Betrag
+        dabei nicht automatisch.
       </p>
 
       <h2>Was wird gelöscht?</h2>
       <p>
         Wir löschen deinen Login mit der E-Mail-Adresse, dein Profilbild und deine persönlichen
         Einstellungen. Auch deine Chats mit WerkFlow KI und deine Problemmeldungen löschen wir.
-        Wir entfernen deine Anfragen zum Beitritt und zur Löschung sowie Hinweise auf abgelehnte
-        Übertragungen. Das kann in mehreren Schritten passieren. Wenn du später zurückkommst,
-        musst du dich neu registrieren.
+        Wir entfernen deine Anfragen zum Beitritt und zur Löschung. Auch Hinweise auf Einträge,
+        die der Server abgelehnt hat, löschen wir. Das kann in mehreren Schritten passieren.
+        Wenn du später zurückkommst, musst du dich neu registrieren.
       </p>
 
       <h2>Was bleibt und warum?</h2>
@@ -107,19 +112,28 @@ export default function KontoLoeschenPage() {
       <p>
         Für bestimmte Nachweise zur Arbeitszeit gelten mindestens zwei Jahre (§ 16 Abs. 2 ArbZG).
         Für Buchungsbelege sind es in der Regel acht Jahre (§ 257 HGB). In WerkFlow kann die Frist
-        länger sein. Für Rechnungen mit einer Löschsperre von zehn Jahren zählt WerkFlow ab dem
-        Ende des Jahres, aus dem die Rechnung stammt. Dein Betrieb sagt dir, welche Frist für deine
-        Unterlagen gilt.
+        länger sein. Dein Betrieb kann Rechnungen zehn Jahre lang vor dem Löschen schützen.
+        Sie zählt ab dem Jahresende. Maßgeblich ist das Belegdatum in WerkFlow. Dein Betrieb sagt dir,
+        welche Frist für deine Unterlagen gilt.
       </p>
       <p>
-        Solange eine Personalakte auf dich verweist, bleiben dein Name und ein Prüfwert deiner
-        E-Mail-Adresse gespeichert. Am Namen erkennt der Betrieb, welche Einträge zu dir gehören.
+        Auch WerkFlow muss seine eigenen Rechnungen für die Steuer aufheben. Für Rechnungen zu
+        WerkFlow-Abos setzt das System zehn Jahre ab Ende des Rechnungsjahres an. Die Angaben
+        zum Käufer bleiben auch nach der Löschung des Kontos oder des Betriebs erhalten.
+      </p>
+      <p>
+        Solange eine Personalakte auf dich verweist, bleiben dein Name und ein Wert zum Abgleich
+        deiner E-Mail-Adresse gespeichert. Am Namen erkennt der Betrieb, welche Einträge zu dir gehören.
         Fällt die letzte dieser Personalakten weg, prüft WerkFlow, ob es auch diese Daten löschen kann.
       </p>
       <p>
         Sicherungskopien der Datenbank bleiben bis zum Ende ihrer Frist von sieben Tagen erhalten.
-        Die Löschung deines Kontos löscht keine Zeiten, die noch auf deinem Handy auf den Versand
-        warten. Bei Fragen erreichst du uns unter{' '}
+        Für Dateien aus Chats und Problemmeldungen ist die Löschung im Speicher acht Tage nach
+        dem Entfernen aus der App vorgesehen. Schlägt sie fehl, versuchen wir es später erneut.
+      </p>
+      <p>
+        Wenn du dein Konto löschst, können noch nicht gesendete Einträge und Fotos auf deinem
+        Handy bleiben. Bei Fragen erreichst du uns unter{' '}
         <a href="mailto:kontakt@werk-flow.app">kontakt@werk-flow.app</a>.
       </p>
     </SitePage>
