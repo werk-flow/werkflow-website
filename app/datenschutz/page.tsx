@@ -1,10 +1,11 @@
 import type { Metadata } from 'next'
+import Link from 'next/link'
 import { SitePage } from '../site-page'
 
 export const metadata: Metadata = { title: 'Datenschutz' }
 
 /*
- * Sources, all read 2026-12-04: Vercel privacy policy (effective 2026-06-01) and DPA
+ * Website sources, all read 2026-12-04: Vercel privacy policy (effective 2026-06-01) and DPA
  * (effective 2026-03-31); Vercel runtime-logs docs; the DPF list entries for Vercel Inc.
  * and Google LLC (both active); Google's contracting-entity page (2026-11-24) and
  * Cloud Data Processing Addendum; § 25 TDDDG; BayLDA's imprint for its address.
@@ -15,8 +16,11 @@ export default function DatenschutzPage() {
     <SitePage>
       <h1>Datenschutz</h1>
       <p>
-        Hier steht, welche Daten anfallen, wenn du diese Seite besuchst oder uns schreibst. Und was
-        mit ihnen passiert.
+        Hier steht, was mit deinen Daten passiert, wenn du diese Seite besuchst, uns schreibst
+        oder die <a href="#app">WerkFlow-App</a> nutzt.
+      </p>
+      <p>
+        <Link href="/konto-loeschen">WerkFlow-Konto löschen</Link>
       </p>
 
       <h2>Wer ist verantwortlich?</h2>
@@ -28,7 +32,7 @@ export default function DatenschutzPage() {
         E-Mail: <a href="mailto:kontakt@werk-flow.app">kontakt@werk-flow.app</a>
       </address>
 
-      <h2>Das Wichtigste</h2>
+      <h2>Das Wichtigste zur Website</h2>
       <ul>
         <li>Diese Seite setzt keine Cookies.</li>
         <li>Sie speichert nichts auf deinem Gerät.</li>
@@ -81,6 +85,183 @@ export default function DatenschutzPage() {
         wir sie nach Ablauf dieser Frist.
       </p>
 
+      <h2 id="app">Die WerkFlow-App im Browser und auf dem Handy</h2>
+      <p>
+        John Geisler, WerkFlow, ist für dein Konto, deine Fragen an uns und die Sicherheit der
+        App verantwortlich. Du erreichst uns unter{' '}
+        <a href="mailto:kontakt@werk-flow.app">kontakt@werk-flow.app</a>.
+      </p>
+      <p>
+        Dein Betrieb ist für die Daten zu deiner Arbeit verantwortlich. Er legt fest, wer deine
+        Zeiten, Aufträge und Arbeitsnachweise sehen darf und wie lange er sie braucht. Wir
+        verarbeiten diese Daten in seinem Auftrag. Frag deinen Betrieb, auf welcher Rechtsgrundlage
+        er sie nutzt und wie du deine Rechte ausübst.
+      </p>
+      <p>
+        Wenn du die App bei Google Play lädst, verarbeitet Google Daten zum Download in eigener
+        Verantwortung. Mehr dazu steht in der{' '}
+        <a href="https://policies.google.com/privacy?hl=de">Datenschutzerklärung von Google</a>.
+      </p>
+
+      <h3>Wenn du dich anmeldest</h3>
+      <p>
+        Du brauchst deine E-Mail-Adresse und dein Passwort. Die App schickt beides an unseren
+        Anmeldedienst Supabase. Er speichert vom Passwort nur einen Prüfwert. WerkFlow prüft,
+        wer du bist und zu welchem Betrieb du gehörst. Dazu nutzt die App deinen Namen, die
+        Kennung deines Kontos und deine Rolle im Betrieb.
+      </p>
+      <p>
+        Hast du selbst einen Vertrag mit uns, brauchen wir diese Daten, um ihn zu erfüllen
+        (Art. 6 Abs. 1 Buchst. b DSGVO). Nutzt du WerkFlow als Mitarbeiter, schützen wir damit
+        dein Konto und lassen nur berechtigte Personen hinein. Das ist unser berechtigtes
+        Interesse nach Art. 6 Abs. 1 Buchst. f DSGVO.
+      </p>
+
+      <h3>Wenn du arbeitest</h3>
+      <p>
+        Unter „Heute“ lädt die Handy-App deine Einsätze für den Tag. Dazu können die Adresse,
+        Namen und Telefonnummern der Ansprechpersonen gehören. Auch Hinweise, wie du ins Gebäude
+        kommst, können dabei sein.
+      </p>
+      <p>
+        Die App erfasst, wann du einstempelst, die Tätigkeit wechselst, Pause machst und
+        ausstempelst. Sie hält auch fest, was du machst, etwa die Fahrt zu einem Auftrag.
+        Dein Betrieb bekommt diese Zeiten. Unter „Mehr“ siehst du deine Zeiteinträge und dein
+        Zeitkonto. Eine Korrektur kannst du im Browser bei deinem Betrieb beantragen.
+      </p>
+      <p>
+        Im Arbeitsnachweis hältst du auf dem Handy fest, was du beim Einsatz gemacht hast.
+        Du kannst eintragen, welches Material du verbraucht hast. Am Ende meldest du, ob alles
+        erledigt ist, etwas offen ist oder der Einsatz nicht möglich war. Diese Angaben gehen
+        an deinen Betrieb.
+      </p>
+      <p>
+        Fügst du ein Foto hinzu, speichert WerkFlow es mit dem Dateinamen beim Auftrag.
+        Unterschreibt jemand auf deinem Handy, gehören auch der Name der Person und die
+        Unterschrift zum Nachweis.
+      </p>
+      <p>
+        Im Browser kann dein Betrieb auch Urlaub, Krankmeldungen und Unterlagen zu deiner
+        Arbeit verwalten. Wer diese Daten sehen darf, hängt von der Rolle im Betrieb und
+        der Art der Unterlage ab.
+      </p>
+
+      <h3>Was bleibt im Browser?</h3>
+      <p>
+        Die App nutzt Cookies für deine Anmeldung und die Wahl deines Betriebs. Damit du ohne
+        Netz arbeiten kannst, speichert sie den Tagesplan im Browser. Beim Abmelden löscht sie
+        den Plan. Noch nicht gesendete Zeiten und Entwürfe können im Browser bleiben.
+      </p>
+
+      <h3>Was bleibt auf deinem Handy?</h3>
+      <p>
+        Die App speichert deine Anmeldung und die Einsätze für heute verschlüsselt. So kannst
+        du auch ohne Netz weiterarbeiten. Dein Passwort speichert die App dafür nicht.
+        Ab Mitternacht deutscher Zeit zeigt sie den alten Tagesplan nicht mehr an. Beim
+        nächsten Laden löscht sie ihn.
+      </p>
+      <p>
+        Beim Abmelden löscht die App die Anmeldung und den Tagesplan auf dem Handy. Schlägt
+        das fehl, versucht sie es beim nächsten Öffnen erneut. Ist der Speicher beschädigt,
+        können Daten auf dem Handy bleiben. Ohne Netz kann die Anmeldung auf dem Server weiter
+        bestehen.
+      </p>
+      <p>
+        Noch nicht gesendete Zeiten bleiben auch nach dem Abmelden verschlüsselt auf dem Handy.
+        Der letzte Stand der Stempeluhr bleibt dann bei diesen Zeiten. Zum Senden öffne die
+        App mit Netz und melde dich mit demselben Konto im selben Betrieb an. Die Zeit bleibt
+        in der Warteschlange, bis der Server sie bestätigt oder du sie dort löschst.
+      </p>
+      <p>
+        Die Handy-App legt eine Kopie deiner Einsatzfotos in ihrem eigenen Ordner ab.
+        Sie entfernt die Kopie, sobald der Server das Foto beim Auftrag gespeichert hat.
+        Dein Original in der Fotogalerie bleibt erhalten.
+      </p>
+      <p>
+        Die App speichert den Text deines Arbeitsnachweises verschlüsselt auf dem Handy.
+        Auch die Unterschrift bleibt dort verschlüsselt, bis der Server die Antwort bestätigt.
+      </p>
+
+      <h3>Standort und technische Daten</h3>
+      <p>
+        Die Handy-App ruft deinen Standort nicht über GPS ab. Die Adresse im Auftrag kommt
+        von deinem Betrieb. Aus deiner IP-Adresse kann Vercel auf eine Stadt schließen.
+        Das kann eine andere Stadt sein als die, in der du gerade arbeitest.
+      </p>
+      <p>
+        Bei Einsatzfotos entfernt die Handy-App den Aufnahmeort aus der Bilddatei vor dem
+        Versand. Lädst du ein Foto im Browser hoch, kann der Aufnahmeort in der Datei bleiben.
+      </p>
+      <p>
+        Bei Anfragen an den Server fallen deine IP-Adresse, der Zeitpunkt, die aufgerufene
+        Adresse und der Status der Antwort an. Die Handy-App meldet auch, welches System und
+        welche Version der App du nutzt. So kann der Server prüfen, ob du ein Update brauchst.
+        Bei Fehlern halten wir fest, was schiefging. Wir nutzen diese Daten, um den Dienst zu
+        schützen und Fehler zu finden. Das ist unser berechtigtes Interesse nach Art. 6 Abs. 1
+        Buchst. f DSGVO.
+      </p>
+      <p>
+        Lehnt der Server einen Eintrag ab, können der Admin und das Büro einen Hinweis sehen.
+        Er zeigt, wer ihn wann senden wollte und woran es lag. Der Text des Eintrags steht
+        nicht darin. Wir löschen den Hinweis 90 Tage nach der Klärung oder früher, wenn du
+        dein Konto löschst.
+      </p>
+
+      <h3>Wer hilft uns beim Betrieb der App?</h3>
+      <ul>
+        <li>
+          Supabase übernimmt die Anmeldung und speichert die Daten in einer Datenbank in
+          Frankfurt am Main. Dein Profilbild liegt bei Supabase. Wer den Link hat, kann es sehen.
+        </li>
+        <li>Vercel betreibt die Server für die App in Frankfurt am Main.</li>
+        <li>Cloudflare speichert die Dateien zu deinen Aufträgen in der EU.</li>
+        <li>
+          Resend verschickt Einladungen und Bestätigungscodes. Wenn du uns schreibst, läuft
+          die E-Mail über Google Workspace.
+        </li>
+        <li>Für die Abrechnung von WerkFlow-Abos nutzen wir Stripe.</li>
+        <li>
+          Ist die Nutzungsstatistik für deinen Betrieb aktiv, zählt PostHog in der EU, wie
+          oft ihr bestimmte Schritte ausführt. Wir senden dafür die Kennung des Betriebs,
+          den Ablauf und den Schritt. Dein Name und deine persönliche Kennung gehen nicht mit.
+        </li>
+        <li>
+          Nutzt du im Browser WerkFlow KI, verarbeitet Anthropic deine Nachrichten, um dir
+          zu antworten. Dazu können auch Daten aus Aufträgen und Dateien gehören.
+          WerkFlow löscht die einzelnen Chatbeiträge nach zwölf Monaten.
+        </li>
+      </ul>
+
+      <h3>Wenn du im Browser ein Problem meldest</h3>
+      <p>
+        Damit wir den Fehler finden, bekommen wir deinen Text und Angaben zu deinem Gerät,
+        deinem Browser und den letzten Schritten in der App. Du kannst ein Bildschirmfoto
+        und Dateien mitschicken. Wir löschen die Originale 90 Tage nach Abschluss der
+        Meldung, spätestens zwölf Monate nach dem Versand. Die bereinigte Kopie und den
+        Verlauf löschen wir 24 Monate nach Abschluss.
+      </p>
+
+      <h3>Wie lange bleiben die Daten?</h3>
+      <p>
+        Deine Kontodaten brauchen wir, solange dein Konto besteht. Beendet dein Betrieb deinen
+        Zugang, bleibt dein Konto zunächst bestehen. Du kannst die Löschung auch ohne Anmeldung
+        per E-Mail anfragen. Hier erfährst du, wie du dein{' '}
+        <Link href="/konto-loeschen">WerkFlow-Konto löschen</Link> kannst.
+      </p>
+      <p>
+        Wir löschen deinen Login mit der E-Mail-Adresse, dein Profilbild und deine Einstellungen.
+        Auch deine Chats mit WerkFlow KI und deine Problemmeldungen löschen wir. Solange eine
+        Personalakte auf dich verweist, bleiben dein Name und ein Prüfwert der E-Mail-Adresse
+        gespeichert. Sicherungskopien der Datenbank bleiben bis zum Ende ihrer Frist von sieben
+        Tagen erhalten.
+      </p>
+      <p>
+        Dein Betrieb behält seine Unterlagen und die Änderungen daran. Dazu gehören etwa
+        Arbeitszeiten, Arbeitsnachweise, Fotos und Rechnungen. Für bestimmte Nachweise zur
+        Arbeitszeit gelten mindestens zwei Jahre (§ 16 Abs. 2 ArbZG). Dein Betrieb erklärt
+        dir, wie lange er welche Unterlagen braucht.
+      </p>
+
       <h2>Deine Rechte</h2>
       <p>Du hast das Recht auf:</p>
       <ul>
@@ -102,7 +283,7 @@ export default function DatenschutzPage() {
         poststelle@lda.bayern.de.
       </p>
 
-      <h2>Musst du Daten angeben?</h2>
+      <h2>Musst du beim Besuch der Website Daten angeben?</h2>
       <p>
         Nein. Ohne die technischen Daten kann dein Browser die Seite aber nicht laden. Wir treffen
         keine automatischen Entscheidungen über dich.

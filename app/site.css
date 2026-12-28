@@ -31,20 +31,32 @@ body:has(> .site) {
   font-weight: 600;
 }
 
-.site h2 {
+.site h2,
+.site h3 {
   margin: 2rem 0 0.5rem;
   font-size: 1.125rem;
   line-height: 1.35;
   font-weight: 600;
 }
 
+.site h3 {
+  margin-top: 1.5rem;
+  font-size: 1.0625rem;
+}
+
+.site ol li + li {
+  margin-top: 0.75rem;
+}
+
 .site p,
+.site ol,
 .site ul,
 .site address {
   margin: 0 0 1rem;
   font-style: normal;
 }
 
+.site ol,
 .site ul {
   padding-left: 1.25rem;
 }
