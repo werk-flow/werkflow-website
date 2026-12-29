@@ -133,7 +133,8 @@ export default function DatenschutzPage() {
         Die App erfasst, wann du einstempelst, die Tätigkeit wechselst, Pause machst und
         ausstempelst. Sie hält auch fest, was du machst, etwa die Fahrt zu einem Auftrag.
         Dein Betrieb bekommt diese Zeiten. Mit Netz siehst du unter „Mehr“ deine Zeiteinträge
-        und dein Zeitkonto. Eine Korrektur kannst du im Browser bei deinem Betrieb beantragen.
+        und dein Zeitkonto. Eine Korrektur kannst du im Browser oder auf dem Handy bei deinem
+        Betrieb beantragen. Auf dem Handy gibst du dafür den Tag, die Uhrzeit und den Grund an.
       </p>
       <p>
         Im Arbeitsnachweis hältst du auf dem Handy fest, was du beim Einsatz gemacht hast.
@@ -146,7 +147,7 @@ export default function DatenschutzPage() {
         Fügst du ein Foto hinzu, speichert WerkFlow es mit dem Dateinamen beim Auftrag.
         Wer den Nachweis auf deinem Handy prüft, kann dazu eine Antwort geben. Wir speichern
         die Antwort, den Namen der Person und wie sie zum Kunden steht. Dazu können ein Grund
-        und die Unterschrift der Person kommen.
+        und die Unterschrift der Person kommen. Die Person kann auch ihre Rolle angeben.
       </p>
       <p>
         Im Browser kann dein Betrieb auch Urlaub, Krankmeldungen und Unterlagen zu deiner
@@ -171,7 +172,17 @@ export default function DatenschutzPage() {
         nächsten Laden löscht sie ihn.
       </p>
       <p>
-        Beim Abmelden löscht die App die Anmeldung und den Tagesplan auf dem Handy. Schlägt
+        Zu deinen Aufträgen speichert die App auch Anweisungen, Kontakte und Materialmengen
+        verschlüsselt auf dem Handy. Von den Unterlagen merkt sie sich die Namen und Kennungen.
+        Die Dateien öffnest du im Browser. Läuft die Uhr für einen Auftrag noch, können seine
+        Daten auch nach Mitternacht verfügbar sein. Verweigert der Server den Zugriff, entfernt
+        die App den Auftrag aus dem Tagesplan. Die Kennung des Auftrags kann bis Mitternacht
+        deutscher Zeit auf dem Handy bleiben.
+      </p>
+      <p>
+        Die App merkt sich deine zuletzt genutzten Artikel ohne Angaben zum Lieferanten.
+        Beim Abmelden löscht die App die Anmeldung und den Tagesplan auf dem Handy.
+        Sie löscht auch die Liste der Artikel und die Auftragsdaten für die Arbeit ohne Netz. Schlägt
         das fehl, versucht sie es beim nächsten Öffnen erneut. Ist der Speicher beschädigt,
         können Daten auf dem Handy bleiben. Ohne Netz kann die Anmeldung auf dem Server weiter
         bestehen.
@@ -180,8 +191,8 @@ export default function DatenschutzPage() {
         Noch nicht gesendete Zeiten bleiben auch nach dem Abmelden verschlüsselt auf dem Handy.
         Der letzte Stand der Stempeluhr bleibt dann bei diesen Zeiten. Ohne offene Zeiten
         löscht die App diesen Stand beim Abmelden. Zum Senden öffne die App mit Netz.
-        Melde dich mit demselben Konto im selben Betrieb an. Die Zeit bleibt
-        in der Warteschlange, bis der Server sie bestätigt oder du sie dort löschst.
+        Melde dich mit demselben Konto an und wähle den Betrieb, für den du die Zeit erfasst hast.
+        Die Zeit bleibt in der Warteschlange, bis der Server sie bestätigt oder du sie dort löschst.
       </p>
       <p>
         Die Handy-App legt eine Kopie deiner Einsatzfotos in ihrem eigenen Ordner ab.
@@ -201,7 +212,8 @@ export default function DatenschutzPage() {
       <p>
         Auch nach dem Abmelden können noch Einträge auf den Versand warten. Dazu gehören
         Arbeitsnachweise, Antworten dazu, Buchungen von Material und Angaben zum Ende des
-        Einsatzes.
+        Einsatzes. Hast du keinen Zugriff mehr auf den Betrieb, kannst du die offenen Einträge
+        und Fotos nicht mehr senden. Kläre mit dem Büro dieses Betriebs, was noch fehlt.
       </p>
 
       <h3>Standort und technische Daten</h3>
@@ -243,6 +255,18 @@ export default function DatenschutzPage() {
           Frankfurt am Main. Dein Profilbild liegt bei Supabase. Wer den Link hat, kann es sehen.
         </li>
         <li>Vercel führt die Serverfunktionen der App in Frankfurt am Main aus.</li>
+        <li>
+          Die Handy-App fragt bei Expo (USA) nach Updates. Dabei erhält Expo deine IP-Adresse
+          und eine zufällige Kennung, die die App auf deinem Handy speichert.
+          Die App meldet, ob du Android oder iOS nutzt. Sie nennt ihre Laufzeitversion und
+          den Kanal für Updates. So kann Expo das passende Update finden. Die App meldet auch,
+          in welcher Umgebung sie läuft und welche Versionen der Schnittstelle und des Protokolls
+          sie nutzt. Sie gibt an, welche Datenformate sie lesen kann und wie Expo Fehler melden
+          soll. Je nach Anfrage sendet sie Kennungen für das aktuelle, das mitgelieferte oder
+          das angefragte Update. Auch Kennungen fehlgeschlagener Updates und eine Meldung zum
+          letzten Absturz können dabei sein. Expo kann der App weitere Angaben vorgeben, die
+          sie bei der nächsten Anfrage zurücksendet.
+        </li>
         <li>Cloudflare speichert die Dateien zu deinen Aufträgen in der EU.</li>
         <li>
           Resend verschickt Einladungen, Bestätigungscodes und E-Mails mit Dokumenten aus der

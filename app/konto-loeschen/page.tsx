@@ -40,8 +40,8 @@ export default function KontoLoeschenPage() {
         nicht mehr senden.
       </p>
       <p>
-        In der Handy-App findest du diese Anleitung unter „Mehr“, „Profil“ und „Datenschutz“.
-        Wähle dort „WerkFlow-Konto löschen“. Dein Konto löschst du im Browser.
+        Öffne in der Handy-App „Mehr“ und dann „Profil“. Tippe auf „Konto löschen (im Browser)“.
+        Damit öffnest du „Konto &amp; Sicherheit“ im Browser. Mach dort mit Schritt 2 weiter.
       </p>
       <ol>
         <li>
