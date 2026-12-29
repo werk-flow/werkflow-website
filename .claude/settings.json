@@ -1,0 +1,16 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "^mcp__.+__t3_thread_send$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "hook=\"$HOME/code/werkflow-app/.claude/hooks/queue-coordinator.ts\"; [ -f \"$hook\" ] || exit 0; exec bun --no-env-file \"$hook\"",
+            "timeout": 5
+          }
+        ]
+      }
+    ]
+  }
+}
