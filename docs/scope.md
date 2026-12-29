@@ -1,6 +1,6 @@
 # Website scope
 
-Status: living — last reviewed 2026-12-04
+Status: living — last reviewed 2026-12-28
 
 ## Purpose and current state
 
@@ -12,7 +12,7 @@ One application at the repository root serves all of them and is the only thing 
 
 The Vercel project `werkflow-website` deploys the repository root with the Next.js preset. Choosing one design, combining them, or publishing any of them is separate authorized work; no study is a selected design. Backend services and the launch of a real landing page remain open.
 
-Until then, werk-flow.app shows a deliberately plain holding site at `/`, `/impressum` and `/datenschutz`, requested 2026-12-04 because partners may look the company up. It commits to no visual identity: system font, black on white, no logo, colour, illustration or marketing claim. It sets no cookies and loads nothing from other hosts, which keeps the privacy notice short. Adding any of those means updating `/datenschutz` first. The Impressum and privacy texts are researched working texts, not legal advice; their sources are listed in the Datenschutz page code.
+The plain holding site serves `/`, `/impressum`, `/datenschutz` and `/konto-loeschen`. It commits to no visual identity: system font, black on white, no logo, colour, illustration or marketing claim. It sets no cookies and loads nothing from other hosts. Adding any of those means updating `/datenschutz` first. The legal pages are working texts for owner review. The website sources are listed in the Datenschutz page code.
 
 The founders' [public-offer condition](../../werkflow-business/docs/offer.md#next-public-offer) governs future launch messaging. A draft page must label planned scope appropriately and must not invent a trial, price, guarantee, store link, or current AI feature.
 

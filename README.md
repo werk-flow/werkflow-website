@@ -25,9 +25,9 @@ and assets:
 change the design, `A`, `O` and `F` change the model, `0` opens the overview. The studies live in the `app/(studies)`
 route group with their own stylesheet and switcher, and are marked noindex.
 
-`/`, `/impressum` and `/datenschutz` are the public holding site: system font, black on white, no brand, no
+`/`, `/impressum`, `/datenschutz` and `/konto-loeschen` are the public holding site: system font, black on white, no brand, no
 cookies, tracking, external fonts or scripts. `app/site.css` styles them. `proxy.ts` answers 404 for every study
-route on werk-flow.app and www.werk-flow.app, so the public domains show only these three pages. The studies stay
+route on werk-flow.app and www.werk-flow.app, so the public domains show only these four pages. The studies stay
 reachable on the Vercel deployment URLs.
 
 Origin is [werk-flow/werkflow-website](https://github.com/werk-flow/werkflow-website). Git publication is separate from deploying a website or connecting domains.

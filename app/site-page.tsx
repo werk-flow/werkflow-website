@@ -11,6 +11,7 @@ export function SitePage({ children }: { children: ReactNode }) {
           <Link href="/">Start</Link>
           <Link href="/impressum">Impressum</Link>
           <Link href="/datenschutz">Datenschutz</Link>
+          <Link href="/konto-loeschen">Konto löschen</Link>
         </nav>
       </footer>
     </div>
