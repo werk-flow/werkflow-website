@@ -256,16 +256,14 @@ export default function DatenschutzPage() {
         </li>
         <li>Vercel führt die Serverfunktionen der App in Frankfurt am Main aus.</li>
         <li>
-          Die Handy-App fragt bei Expo (USA) nach Updates. Dabei erhält Expo deine IP-Adresse
-          und eine zufällige Kennung, die die App auf deinem Handy speichert.
-          Die App meldet, ob du Android oder iOS nutzt. Sie nennt ihre Laufzeitversion und
-          den Kanal für Updates. So kann Expo das passende Update finden. Die App meldet auch,
-          in welcher Umgebung sie läuft und welche Versionen der Schnittstelle und des Protokolls
-          sie nutzt. Sie gibt an, welche Datenformate sie lesen kann und wie Expo Fehler melden
-          soll. Je nach Anfrage sendet sie Kennungen für das aktuelle, das mitgelieferte oder
-          das angefragte Update. Auch Kennungen fehlgeschlagener Updates und eine Meldung zum
-          letzten Absturz können dabei sein. Expo kann der App weitere Angaben vorgeben, die
-          sie bei der nächsten Anfrage zurücksendet.
+          Expo (USA) liefert Updates für die Handy-App. Dabei erhält Expo deine IP-Adresse und
+          eine zufällige Kennung, die die App auf deinem Handy speichert. Dazu kommen dein
+          System (Android oder iOS), die genutzten App- und Update-Versionen und technische
+          Angaben zur Anfrage. Auch eine Meldung zum letzten Absturz beim Start kann dabei sein.
+          Expo ist nach dem{' '}
+          <a href="https://www.dataprivacyframework.gov/participant/5606">EU-US Data Privacy Framework</a>{' '}
+          zertifiziert und nennt für die Datenübertragung auch die{' '}
+          <a href="https://expo.dev/terms">EU-Standardvertragsklauseln</a>.
         </li>
         <li>Cloudflare speichert die Dateien zu deinen Aufträgen in der EU.</li>
         <li>
